@@ -1,5 +1,5 @@
 [Consensus](Consensus)
 
-[Virtual Machine](Virtual Machine)
+[Virtual Machine](Virtual_Machine)
 
 [Governance](Governance)
