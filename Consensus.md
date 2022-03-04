@@ -1,0 +1,11 @@
+## Formal HoneyBadger BFT Consensus protocol description
+[https://eprint.iacr.org/2016/199.pdf]()
+## HoneyBadger Consensus scheme
+![](https://codaio.imgix.net/docs/YRwZeTeTkY/blobs/bl-NYfB7X4PFr/4556e7265575bb9417587c6a4a7b28b7d510a684fc536e965fdc7830e47b216311b393aebe3f1ac9df194b039e6869d50f693ac840808a21ef9b09df7d579d948cc8fe0e3e2b1ffce77b1dbb3c7949c52ba15b36fdc0e0525b037130d4069e916c1454d7?auto=format%2Ccompress&fit=max)
+## Subprotocols
+### Reliable Broadcast
+![](https://codaio.imgix.net/docs/YRwZeTeTkY/blobs/bl-Z3BLiiaIJq/3ad353932a36320cc9305d1cfbe5dcff3ee79ac3ddbf758916165ee67a5be8c0bbb4f3587ea49b09c8df91e74357e17f49668a5fde0e9b7d7600e2b5a340b1c0b53b82d988b25ac6b201ff428db67c78927c68e219084b0bd82939f75267fcc02e40fcf9?auto=format%2Ccompress&fit=max)
+### BinaryAgreement
+![](https://codaio.imgix.net/docs/YRwZeTeTkY/blobs/bl-Faw83moAZ9/1d5be0dade94e2a20f2f4a8e314b76dd610d8e11dba916584e24a1de7dd85b44ec2751c2fc741fa3a07fca5835c8b9f4442ac6c5913510ffcf7c72bdd75d4c2b705677a4df2d15cceaf2c565dca38f281f62dfb99db93fbd8e16eb2e983df35b74f7f892?auto=format%2Ccompress&fit=max)
+### Common Coin
+![](https://codaio.imgix.net/docs/YRwZeTeTkY/blobs/bl-MsDml-lndh/9d4c8aec16b5f726153dea2d958791521dce50a7141f2809d6464f561d07ad113109fcb3b1bd5bac800173389766eae4561cbab4333214acc5e6420e9a83d85bb041e6b877caa23ccaa0e47f9f8c16bebb874a5eed79a9696baa0cf9e7a38bf2e1757816?auto=format%2Ccompress&fit=max)
