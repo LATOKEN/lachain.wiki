@@ -2,6 +2,7 @@
 [https://eprint.iacr.org/2016/199.pdf]()
 ## HoneyBadger Consensus scheme
 ![](https://codaio.imgix.net/docs/YRwZeTeTkY/blobs/bl-NYfB7X4PFr/4556e7265575bb9417587c6a4a7b28b7d510a684fc536e965fdc7830e47b216311b393aebe3f1ac9df194b039e6869d50f693ac840808a21ef9b09df7d579d948cc8fe0e3e2b1ffce77b1dbb3c7949c52ba15b36fdc0e0525b037130d4069e916c1454d7?auto=format%2Ccompress&fit=max)
+HoneyBadger is responsible for decrypting the shares and generate a valid message (transaction receipts) that will be accepted by the all. But a node has its own encrypted share only (which is different for each nodes) and can decrypt its own share only. It depends on others to deliver their decrypted shares. No one delivers their encrypted share. To get a correct encrypted share, the HoneyBadger protocol depends on CommonSubset protocol
 ## Subprotocols
 ### Common Subset
 #### Reliable Broadcast
