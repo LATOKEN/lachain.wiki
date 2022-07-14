@@ -13,7 +13,9 @@ There are N instance of Reliable Broadcast (one for each validator). The purpose
 The messaging is done in several steps: ValMessage, EchoMessage, ReadyMessage.
 
 How ValMessage is created?
-Pieces of codewords are created for each validator from the encrypted share via ErasureCoding. The codewords are used as leaves to build Merkle Tree and ValMessages for validators. EchoMessage is simply confirmation of ValMessage. When an instance 'i' receives a ValMessage from validator 'i', it delivers EchoMessage to everyone. So after enough EchoMessage is delivered, an instance 'i' can decode combining received EchoMessage and sends ReadyMessage which confirms that 'I just got all necessary info for validator i and decoded them properly'. The same process is happening in all instances. 
+Pieces of codewords are created for each validator from the encrypted share via ErasureCoding. The codewords are used as leaves to build [Merkle Tree](https://en.wikipedia.org/wiki/Merkle_tree) and ValMessages for validators. 
+
+EchoMessage is simply confirmation of ValMessage. When an instance 'i' receives a ValMessage from validator 'i', it delivers EchoMessage to everyone. So after enough EchoMessage is delivered, an instance 'i' can decode combining received EchoMessage and sends ReadyMessage which confirms that 'I just got all necessary info for validator i and decoded them properly'. The same process is happening in all instances. 
 ![](https://codaio.imgix.net/docs/YRwZeTeTkY/blobs/bl-Z3BLiiaIJq/3ad353932a36320cc9305d1cfbe5dcff3ee79ac3ddbf758916165ee67a5be8c0bbb4f3587ea49b09c8df91e74357e17f49668a5fde0e9b7d7600e2b5a340b1c0b53b82d988b25ac6b201ff428db67c78927c68e219084b0bd82939f75267fcc02e40fcf9?auto=format%2Ccompress&fit=max)
 ### Binary Agreement
 ![](https://codaio.imgix.net/docs/YRwZeTeTkY/blobs/bl-Faw83moAZ9/1d5be0dade94e2a20f2f4a8e314b76dd610d8e11dba916584e24a1de7dd85b44ec2751c2fc741fa3a07fca5835c8b9f4442ac6c5913510ffcf7c72bdd75d4c2b705677a4df2d15cceaf2c565dca38f281f62dfb99db93fbd8e16eb2e983df35b74f7f892?auto=format%2Ccompress&fit=max)
